@@ -1,0 +1,1 @@
+Whilst building a Swiss army knife of a browser, the founder of this open source project desired for this project to a place where new developers and hobbyists can gain experiences contributing. So do contribute.
